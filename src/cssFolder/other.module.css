@@ -1,0 +1,257 @@
+.Genral_Info_Container {
+    position: absolute;
+    top: 85px;
+    left: 250px;
+    user-select: none;
+}
+
+.General_info_body {
+    width: 900px;
+    background-color: white;
+
+    padding: 10px;
+    box-shadow: 1px 1px 5px;
+    border-radius: 20px;
+}
+p {
+    margin: 0;
+}
+h4 {
+    margin: 0;
+}
+.label_container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #0e6d2c;
+}
+
+.parent_label {
+    font-weight: 500;
+}
+
+.arrow_icon {
+    margin: 0 8px;
+    font-size: 12px;
+    font-weight: 0;
+}
+
+.child_label {
+    font-weight: bolder;
+}
+
+.completion_level {
+    width: 700px;
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+}
+
+.completion_level hr {
+    width: 50px;
+    border: none;
+    border-top: 1px solid black;
+}
+
+.child_completion_level {
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    color: gray;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.index {
+    border: solid;
+    padding: 3px;
+    border-radius: 50%;
+}
+
+.current_level {
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    color: #0e6d2c;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-left: 300px;
+    margin-top: 15px;
+}
+
+.save {
+    width: 150px;
+    height: 30px;
+    background-color: #0b5b25;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.next {
+    width: 150px;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    color: #0e6d2c;
+    border: none;
+    border-radius: 10px;
+}
+
+.icon_after_saved {
+    width: 13px;
+    height: 13.5px;
+    border: #0e6d2c solid;
+
+    padding: 1.5px;
+    border-radius: 50%;
+    background-color: #0e6d2c;
+    color: white;
+}
+
+.input_label_part {
+    width: 250px;
+    height: 30px;
+    border: rgb(201, 201, 201) 1px solid;
+    border-radius: 8px;
+    margin-left: 20px;
+    padding-left: 10px;
+}
+.input_label {
+    width: 550px;
+    height: 30px;
+    border: rgb(201, 201, 201) 1px solid;
+    border-radius: 8px;
+    margin-left: 20px;
+    padding-left: 10px;
+}
+
+.input_label:focus {
+    outline: none;
+}
+
+.impact_container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.label_impact {
+    width: 80px;
+    position: relative;
+    display: block;
+    top: 7px;
+    left: 30px;
+    background-color: white;
+    padding-left: 2px;
+    padding-right: 2px;
+    font-size: small;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.add_btn {
+    width: 100px;
+    height: 30px;
+    border: none;
+    background-color: #0e6d2c;
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    margin-left: 20px;
+}
+
+.labels {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+    margin-left: 40px;
+}
+
+.type_label {
+    width: 150px;
+    height: 30px;
+    border: rgb(201, 201, 201) 1px solid;
+    border-radius: 8px;
+    margin-left: 20px;
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+.type_label:focus {
+    outline: none;
+}
+
+.type_description {
+    width: 650px;
+    height: 30px;
+    border: rgb(201, 201, 201) 1px solid;
+    border-radius: 8px;
+    margin-left: 25px;
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+.combination_label {
+    width: 150px;
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 15px;
+
+    position: relative;
+    left: 30px;
+    top: 7px;
+    background-color: white;
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+.location_label {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.combination_input {
+    width: 840px;
+    height: 30px;
+    border: rgb(201, 201, 201) 1px solid;
+    border-radius: 8px;
+    margin-left: 20px;
+    padding-left: 10px;
+}
+.location_label{
+    width: 170px;
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 15px;
+
+    position: relative;
+    left: 30px;
+    top: 7px;
+    background-color: white;
+    padding-left: 2px;
+    padding-right: 2px;
+}
+.location_input{
+    width: 840px;
+    height: 30px;
+    border: rgb(201, 201, 201) 1px solid;
+    border-radius: 8px;
+    margin-left: 20px;
+    padding-left: 10px;
+}

@@ -1,0 +1,136 @@
+.Genral_Info_Container {
+    position: absolute;
+    top: 85px;
+    left: 250px;
+    user-select: none;
+}
+
+.General_info_body {
+    width: 900px;
+    background-color: white;
+
+    padding: 10px;
+    box-shadow: 1px 1px 5px;
+    border-radius: 20px;
+}
+
+p {
+    margin: 0;
+}
+
+h4 {
+    margin: 0;
+}
+
+.label_container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #0e6d2c;
+}
+
+.parent_label {
+    font-weight: 500;
+}
+
+.arrow_icon {
+    margin: 0 8px;
+    font-size: 12px;
+    font-weight: 0;
+}
+
+.child_label {
+    font-weight: bolder;
+}
+
+.completion_level {
+    width: 700px;
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    color: #0e6d2c;
+}
+
+.completion_level hr {
+    width: 50px;
+    border: none;
+    border-top: 1px solid black;
+}
+
+.child_completion_level {
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    color: gray;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.index {
+    border: solid;
+    padding: 3px;
+    border-radius: 50%;
+}
+
+.current_level {
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    color: #0e6d2c;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.save {
+    width: 150px;
+    height: 30px;
+    background-color: #0b5b25;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-left: 350px;
+    margin-top: 20px;
+}
+
+.icon_after_saved {
+    width: 13px;
+    height: 13.5px;
+    border: #0e6d2c solid;
+
+    padding: 1.5px;
+    border-radius: 50%;
+    background-color: #0e6d2c;
+    color: white;
+}
+
+.gen_image {
+    width: 250px;
+    height: 250px;
+    margin-left: 300px;
+    margin-top: 10px;
+}
+
+.description {
+    color: rgb(63, 63, 63);
+    margin-left: 30px;
+    width: 700px;
+}
+
+.div_formulation {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-left: 30px;
+}
+
+.para_gap {
+    margin-left: 30px;
+}

@@ -1,0 +1,175 @@
+.Ingredient_List_Body {
+    position: absolute;
+    top: 85px;
+    left: 250px;
+    user-select: none;
+}
+
+.label {
+    margin-bottom: 30px;
+    color: #0e6d2c;
+    font-weight: 600;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+p {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+.Ingredient_list_content {
+    width: 900px;
+    height: 350px;
+    background-color: white;
+
+    padding: 10px;
+    box-shadow: 1px 1px 5px;
+    border-radius: 20px;
+}
+
+.nav {
+    margin-left: 20px;
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 340px;
+}
+
+.nav_left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav_right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon {
+    width: 15px;
+    height: 15px;
+    background-color: rgb(237, 237, 237);
+    border-radius: 8px;
+    padding: 5px;
+    color: #0e6d2cbb;
+}
+
+.magnifier {
+    position: absolute;
+    left: 175px;
+    margin-top: 6px;
+    color: #0e6d2cbb;
+    font-weight: bolder;
+}
+
+.search_bar {
+    color: #0e6d2c;
+}
+
+label {
+    font-weight: 700;
+}
+
+.input_search {
+    width: 200px;
+    height: 30px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(237, 237, 237);
+    padding-left: 40px;
+    color: #0e6d2c;
+    font-weight: 600;
+}
+
+.input_search:focus {
+    outline: none;
+}
+
+.input_search::placeholder {
+    color: #0e6d2cbb;
+    font-weight: 700;
+}
+
+.list_schema {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+    margin: 10px;
+    margin-left: 50px;
+    font-size: small;
+    font-weight: 600;
+}
+
+.item_div {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 1px;
+    user-select: none;
+    transition: transform 0.2s ease-in;
+}
+
+.item_div:hover {
+    background-color: rgb(227, 227, 227);
+    transform: scale(1.009);
+    overflow-y: hidden;
+    border-radius: 8px;
+
+}
+
+.description {
+    width: 570px;
+    font-size: smaller;
+    height: 20px;
+}
+
+
+.checkbox {
+    width: 15px;
+    height: 15px;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid gray;
+    border-radius: 50%;
+    outline: none;
+    cursor: pointer;
+    position: relative;
+    background-color: rgb(255, 255, 255);
+}
+
+.checkbox:checked::after {
+    content: '✔️';
+    position: absolute;
+    color: #0e6d2c;
+    font-size: 10px;
+    font-weight: bold;
+    padding-right: 10px;
+}
+
+.item_name {
+    width: 130px;
+    height: 20px;
+    font-size: smaller;
+    overflow: hidden;
+    color: #0e6d2c;
+
+}
+
+.status {
+    width: 80px;
+    font-size: smaller;
+    text-align: center;
+    font-weight: bolder;
+    color: #0e6d2c;
+
+}
+
+.img {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+}

@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400&display=swap');
+
+.header_div {
+    height: 60px;
+    background-color: white;
+    box-shadow: 2px 2px 5px gray;
+
+    display: flex;
+    align-items: center;
+    gap: 400px;
+    user-select: none;
+}
+
+p {
+    margin: 0;
+}
+
+.logo {
+    width: 45px;
+    border-radius: 8pxpx;
+}
+
+.logo_text {
+    font-family: 'Oswald', sans-serif;
+    font-weight: bold;
+    letter-spacing: 6px;
+    line-height: 1.5;
+    font-stretch: ultra-condensed;
+    color: #094e20;
+
+}
+
+.header_left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding-left: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.header_right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding-left: 450px;
+    padding-bottom: 5px;
+
+}
+
+.user_name {
+    color: #0e6d2c;
+    font-weight: 700;
+}
+
+.user_department {
+    color: gray;
+    font-size: smaller;
+
+    padding-top: 0px;
+}
+
+.pfp {
+    width: 35px;
+    border-radius: 100px;
+
+    margin-top: 5px;
+}
